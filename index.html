@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy — TabSola</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: clamp(16px, 5vw, 64px) 14px;
+      font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+      color: #263c50; background: linear-gradient(155deg, #dceafa, #f2f6fa 50%, #e2eaf4) fixed;
+    }
+    main {
+      max-width: 790px; margin: auto; padding: clamp(20px, 5vw, 54px);
+      background: #fff; border-radius: 24px; box-shadow: 0 10px 48px #214f8014;
+    }
+    header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    header img { display: block; max-width: 100%; height: auto; }
+    time { margin-left: auto; color: #52687f; font-size: 14px; }
+    h1, h2 { line-height: 1.22; color: #152f49; text-wrap: balance; }
+    h1 { font-size: clamp(22px, 4vw, 34px); margin: 28px 0 16px; overflow-wrap: anywhere; }
+    h2 { font-size: 21px; margin: 30px 0 10px; }
+    p { margin: 10px 0 0; }
+    a { color: #175d9a; text-underline-offset: 3px; }
+    footer { border-top: 1px solid #dbe5ef; margin-top: 26px; padding-top: 18px; font-size: 14px; color: #465e76; }
+    @media print {
+      body, main { padding: 0; background: white; box-shadow: none; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="./logo.svg" width="145" height="36" alt="TabSola">
+      <time datetime="2026-12-13">Updated December 13, 2026</time>
+    </header>
+    <a href="./ru.html" lang="ru">Русский</a>
+    <h1>Privacy policy</h1>
+    <p>TabSola replaces the New Tab page in Chrome. You can use it without an account.
+      Your settings stay on your device. The extension gives the developer no access to
+      your tiles, browsing history or location.</p>
+
+    <h2>Tiles, links and Chrome history</h2>
+    <p>If you have no saved tiles, TabSola asks Chrome for your most visited sites and
+      displays up to eight of them. When you add a site, TabSola searches Chrome history
+      for matching pages. It uses page titles, URLs, visit counts and visit times to show
+      up to six suggestions. Chrome also supplies site icons.</p>
+    <p>TabSola processes suggestions on your device. It does not copy your browsing history
+      into its own storage or send it to third parties. When you save tiles and top bar links,
+      TabSola stores their names, URLs, order and folder contents in your Chrome profile.</p>
+
+    <h2>Web searches and links</h2>
+    <p>When you submit a search, TabSola passes your query to Chrome, which uses the search
+      engine you selected in the browser. When you follow a link, Chrome opens the site.
+      Search engines and websites handle your data under their own privacy policies.</p>
+
+    <h2>Weather and location</h2>
+    <p>When you search for a city, TabSola sends the text you enter to Open-Meteo’s city
+      search service. To get a forecast, it sends the coordinates of the selected city to
+      Open-Meteo. You can choose a city without granting access to your location.</p>
+    <p>TabSola requests your coordinates from the browser only when you select “Use my location”.
+      It rounds latitude and longitude to two decimal places before saving them and sending
+      them to Open-Meteo. Forecast updates use the saved coordinates. TabSola does not track
+      your movements.</p>
+    <p>TabSola sends requests directly to Open-Meteo over HTTPS. The service can see your
+      IP address. According to <a href="https://open-meteo.com/en/terms">Open-Meteo’s terms</a>,
+      its technical logs may include coordinates. Open-Meteo deletes these logs after 90 days.</p>
+
+    <h2>Data storage and deletion</h2>
+    <p>TabSola stores tiles, links, your selected location, the latest forecast, your landscape
+      and the start date of the landscape rotation in the extension’s local storage.
+      TabSola does not sync this data across devices. While the tab is open, the forecast
+      usually updates every 15 minutes. Each new forecast replaces the previous one. If an
+      update fails, TabSola keeps the last available forecast.</p>
+    <p>You can change or delete tiles and links in edit mode. To replace the saved coordinates,
+      select another city in the weather widget. When you uninstall TabSola, Chrome clears the
+      extension’s local storage and keeps your browsing history.</p>
+    <p>When you export your tiles and folders, TabSola saves them in a file called
+      <strong>tabsola-backup.json</strong> on your device. When you import a file, TabSola
+      reads it locally. Exported files remain on your device after you uninstall TabSola.
+      You can delete them yourself.</p>
+
+    <footer>
+      TabSola does not sell user data, use it for advertising or use analytics services.
+      TabSola’s use of information received from Google APIs complies with the Chrome Web
+      Store User Data Policy, including the
+      <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>.
+    </footer>
+  </main>
+</body>
+</html>
